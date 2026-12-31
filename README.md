@@ -66,3 +66,36 @@ The NodeMCU hosts a local Wi-Fi dashboard for monitoring.
 Shikhar Baranwal
 
 B.Tech Electronics and Communication Engineering
+## Hardware Setup
+
+![Hardware Setup](Results/Hardware_Setup.jpeg)
+
+## Connection Diagram
+
+![Connection Diagram](Results/connection%20diagram.png)
+
+## Internal Hardware Connections
+
+![Internal Connections](Results/internal%20connection.jpeg)
+
+## Live Monitoring Dashboard
+
+### Dashboard View 1
+
+![Dashboard 1](Results/dashboard%201.jpeg)
+
+### Dashboard View 2
+
+![Dashboard 2](Results/dashboard%202.jpeg)
+
+### Dashboard View 3
+
+![Dashboard 3](Results/dashboard%203.jpeg)
+
+## Project Report
+
+[View Complete Li-Fi Project Report](LI-FI_Project_Report.pdf)
+
+## Source Code
+
+[View Arduino Source Code](LiFi_OOK/)
